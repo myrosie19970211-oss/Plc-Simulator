@@ -1,0 +1,53 @@
+{
+  "tickMs": 100,
+  "supplyPressureBaseMpa": 0.6,
+  "routePhysics": [
+    {
+      "pressureMinMpa": 0.0,
+      "pressureMaxMpa": 0.8,
+      "fastChargeRateMpaPerSec": 0.05,
+      "slowChargeRateMpaPerSec": 0.008,
+      "exhaustRateMpaPerSec": 0.03,
+      "idleLeakRateMpaPerSec": 0.002,
+      "heightBaseMm": 0.0,
+      "heightPerMpaMm": 120.0,
+      "heightMinMm": 0.0,
+      "heightMaxMm": 100.0
+    },
+    {
+      "pressureMinMpa": 0.0,
+      "pressureMaxMpa": 0.8,
+      "fastChargeRateMpaPerSec": 0.05,
+      "slowChargeRateMpaPerSec": 0.008,
+      "exhaustRateMpaPerSec": 0.03,
+      "idleLeakRateMpaPerSec": 0.002,
+      "heightBaseMm": 0.0,
+      "heightPerMpaMm": 120.0,
+      "heightMinMm": 0.0,
+      "heightMaxMm": 100.0
+    },
+    {
+      "pressureMinMpa": 0.0,
+      "pressureMaxMpa": 0.8,
+      "fastChargeRateMpaPerSec": 0.05,
+      "slowChargeRateMpaPerSec": 0.008,
+      "exhaustRateMpaPerSec": 0.03,
+      "idleLeakRateMpaPerSec": 0.002,
+      "heightBaseMm": 0.0,
+      "heightPerMpaMm": 120.0,
+      "heightMinMm": 0.0,
+      "heightMaxMm": 100.0
+    }
+  ],
+  "defaults": {
+    "setPressureMpa": [0.35, 0.36, 0.37],
+    "exhaustPressureMpa": [0.05, 0.05, 0.05],
+    "arrivalPrecisionMpa": [0.002, 0.002, 0.002],
+    "arrivalRefreshPeriodSec": 5
+  },
+  "server": {
+    "port": 502,
+    "unitId": 1,
+    "host": "127.0.0.1"
+  }
+}

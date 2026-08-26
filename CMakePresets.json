@@ -1,0 +1,39 @@
+{
+    "version": 3,
+    "configurePresets": [
+        {
+            "name": "msvc2022-debug",
+            "displayName": "MSVC 2022 Debug",
+            "generator": "Ninja",
+            "binaryDir": "${sourceDir}/build",
+            "cacheVariables": {
+                "CMAKE_BUILD_TYPE": "Debug",
+                "CMAKE_C_COMPILER": "cl",
+                "CMAKE_CXX_COMPILER": "cl",
+                "CMAKE_PREFIX_PATH": "D:/Q/qt/6.8.3/msvc2022_64"
+            }
+        },
+        {
+            "name": "msvc2022-release",
+            "displayName": "MSVC 2022 Release",
+            "generator": "Ninja",
+            "binaryDir": "${sourceDir}/build-release",
+            "cacheVariables": {
+                "CMAKE_BUILD_TYPE": "Release",
+                "CMAKE_C_COMPILER": "cl",
+                "CMAKE_CXX_COMPILER": "cl",
+                "CMAKE_PREFIX_PATH": "D:/Q/qt/6.8.3/msvc2022_64"
+            }
+        }
+    ],
+    "buildPresets": [
+        {
+            "name": "msvc2022-debug",
+            "configurePreset": "msvc2022-debug"
+        },
+        {
+            "name": "msvc2022-release",
+            "configurePreset": "msvc2022-release"
+        }
+    ]
+}

@@ -1,0 +1,33 @@
+# CMake build output
+build/
+out/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+Makefile
+
+# Release packages
+release/
+
+# Qt and IDE local state
+.vs/
+.vscode/
+*.user
+*.user.*
+*.autosave
+
+# Generated binaries
+*.exe
+*.dll
+*.pdb
+*.obj
+*.lib
+*.exp
+
+# Local shortcuts, logs, and backups
+*.lnk
+*.log
+*.bak
+*.bkp
